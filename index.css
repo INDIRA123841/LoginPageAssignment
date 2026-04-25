@@ -1,0 +1,146 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    font-family: "Poppins", sans-serif;
+    color: rgb(56, 56, 56);
+    background-color: rgb(215, 255, 242);
+    display: grid;
+    place-content: center;
+    height: 100dvh;
+}
+a{
+    text-decoration: none;
+}
+.parent{
+    background-color: white;
+    width: 390px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #222;
+    padding: 30px;
+    box-sizing: border-box;
+}
+.parent >h1{
+    text-align: center;
+    font-size: 1.4rem;
+    
+}
+.heading{
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 500;
+    margin-top: 6px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 12px;
+}
+.inputBox{
+    display: flex;
+    flex-direction: column;
+}
+.inputBox label{
+    font-size: 0.9rem;
+}
+.inputBox input{
+    display: block;
+    padding: 0 10px;
+    border: none;
+    box-shadow: 0 0 2px #5b5656;
+    height: 33px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.passwordBox > div{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.hideShowPassword{
+    position: absolute;
+    top: 50%;
+    right:10px;
+    transform: translateY(-50%);
+}
+.forgetPass{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.forgetPass label{
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    cursor: pointer;
+}
+.forgetPass a{
+    font-size: 14px;
+    color: rgb(5, 5, 131);
+}
+.submitBtn{
+    display: block;
+    width: 100%;
+    background-color:rgb(4, 4, 49);
+    color: #fff;
+    height: 40px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.submitBtn:hover{
+    background-color: rgb(54, 54, 119);
+    transition: 0.5s;
+    transform: translateY(-7px);
+    cursor: pointer;
+}
+.submitBtn + p{
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 6px;
+}
+.or{
+    margin: 26px 0;
+    border-top: 1px solid rgb(174, 172, 172);
+    position: relative;
+
+}
+.or > span{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background: white;
+    display: block;
+    padding: 0 10px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.signInWithGoogleBtn {
+  width: 100%;
+  height: 40px;
+  border: 1px solid rgb(205, 205, 205);
+  color: rgb(58, 58, 58);
+  font-weight: 600;
+  border-radius: 6px;
+  background: rgb(255, 255, 255);
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.signInWithGoogleBtn:hover{
+    background: #457a04;
+    color: white;
+    transition: 0.5s;
+    transform: scale(1.02);
+}
